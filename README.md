@@ -1,6 +1,8 @@
 *This project has been created as part of the 42 curriculum by sgil--de, tmalpert.*
 
-# push_swap
+<p align="center">
+  <img src="banner/Push_Swap.png" alt="Push_Swap" width="100%">
+</p>
 
 ## Description
 
